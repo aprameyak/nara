@@ -1,5 +1,4 @@
-anthropic>=0.47.0,<1
-ollama>=0.4.1,<1
+strands-agents[anthropic,openai,ollama]>=1.71,<2
 python-dotenv>=1.0.1,<2
 rich>=13.8.0,<15
 prompt_toolkit>=3.0.47,<4

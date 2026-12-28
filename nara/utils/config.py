@@ -37,6 +37,7 @@ def _env(name: str, default: str = "") -> str:
 LLM_BACKEND: str = _env("LLM_BACKEND", "featherless").lower()
 # Default matches a typical `ollama pull` name; must equal a tag from `ollama list`.
 OLLAMA_MODEL: str = _env("OLLAMA_MODEL", "qwen2.5-coder:7b-instruct")
+OLLAMA_HOST: str = _env("OLLAMA_HOST", "http://localhost:11434")
 ANTHROPIC_API_KEY: str = _env("ANTHROPIC_API_KEY")
 FEATHERLESS_API_KEY: str = _env("FEATHERLESS_API_KEY")
 # Catalog: https://featherless.ai/models (e.g. safety-research / cybersecurity)
