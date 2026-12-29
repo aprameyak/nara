@@ -82,3 +82,7 @@ The scanner collects Semgrep and Bandit results and turns them into findings. Th
 ```
 PYTHONPATH=. pytest tests -q
 ```
+
+## Offline remediation review
+
+Open the [review dashboard](remediation/README.md) to triage existing SARIF, Trivy and npm audit reports locally.

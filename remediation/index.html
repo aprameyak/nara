@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Remediation · Nara</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>◈　NARA</strong><span>REMEDIATION</span><small>●　Local only</small></header>
+<main>
+<section><div><h1>Review findings</h1><p>Open existing SARIF, Trivy or npm audit reports. Files stay in this tab.</p></div>
+<label class="button">Add reports<input type="file" multiple id="files" accept=".json,.sarif"></label></section>
+<div id="message" role="status"></div>
+<div id="counts"></div>
+<nav><input id="query" type="search" aria-label="Search" placeholder="Search findings and components">
+<select id="risk" aria-label="Severity"><option value="">All severities</option><option>critical</option><option>high</option><option>medium</option><option>low</option><option>unknown</option></select>
+<select id="state" aria-label="Review status"><option value="">All statuses</option></select>
+<button id="save" disabled>Save review</button>
+<label class="button secondary">Restore review<input type="file" id="restore" accept=".json"></label>
+<button id="clear">Clear</button></nav>
+<div class="grid"><aside><h2>Components</h2><div id="components"></div></aside><article><h2 id="total">Findings</h2><div id="results"></div><button id="more" hidden>Show more</button></article></div>
+<footer>Review decisions last until you close or clear this tab. Save a review to resume later with the same reports.</footer>
+</main>
+<script src="report.js"></script><script src="ui.js"></script>
+</html>
