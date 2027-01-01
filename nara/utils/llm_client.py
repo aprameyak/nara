@@ -6,8 +6,6 @@ logger = logging.getLogger(__name__)
 
 
 def _build_model(backend: str):
-    from strands.models import Model
-
     if backend == "ollama":
         from strands.models.ollama import OllamaModel
 
@@ -27,7 +25,6 @@ def _build_model(backend: str):
             params={"max_tokens": 1024},
         )
     raise ValueError(backend)
-    return None  # pragma: no cover
 
 
 class LLMClient:

@@ -178,11 +178,6 @@ def _fallback_kill_chain(findings: list[dict]) -> list[dict]:
     Minimal hardcoded kill chain used if LLM fails.
     Targets the command injection path which is the primary demo exploit.
     """
-    cmdi = next(
-        (f for f in findings if "command" in f.get("type", "").lower() or
-         "injection" in f.get("type", "").lower()),
-        None
-    )
     chain = [
         {
             "step": "Reconnaissance",

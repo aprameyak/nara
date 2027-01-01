@@ -410,7 +410,6 @@ def install_r_icon_theme() -> None:
     genv = _xfce_session_environ()
     theme_dir = "/usr/share/icons/NARA-Ransomware"
     sizes = ("48x48", "32x32", "22x22", "16x16")
-    categories = ("places", "devices", "mimetypes", "filesystems", "apps")
 
     # ── 1. Populate the theme with R icons for all relevant names ─────
     place_names = [
